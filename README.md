@@ -15,7 +15,7 @@ This repository contains certificates I have earned through courses, training pr
 
 | No. | Certificate / Training | Issuing Organization | Certificate |
 |---|---|---|---|
-| 1 | Data Science | Add Organization | [View Certificate](./certificates/) |
+| 1 | Data Science | Add Organization | [View Certificate](./certificates/Data science training.jpeg) |
 | 2 | Artificial Intelligence | Add Organization | [View Certificate](./certificates/) |
 | 3 | Data Analytics | Add Organization | [View Certificate](./certificates/) |
 | 4 | ICT Training | Add Organization | [View Certificate](./certificates/) |
